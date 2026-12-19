@@ -8,8 +8,8 @@
   },
   {
     "src": "images/kenryu-003.jpg",
-    "title": "Kenry\u016b",
-    "original": "Kenryu\u2560\u00e4003.jpg",
+    "title": "Kenryū",
+    "original": "Kenryu╠ä003.jpg",
     "num": "003",
     "category": "Sculpture"
   },
@@ -36,7 +36,7 @@
   },
   {
     "src": "images/lines-of-passage-101.jpg",
-    "title": "Lines of Passage",
+    "title": "Lines Of Passage",
     "original": "Lines Of Passage101.jpg",
     "num": "101",
     "category": "Mixed Media"
@@ -57,8 +57,8 @@
   },
   {
     "src": "images/kenryu-002.jpg",
-    "title": "Kenry\u016b",
-    "original": "Kenryu\u2560\u00e4002.jpg",
+    "title": "Kenryū",
+    "original": "Kenryu╠ä002.jpg",
     "num": "002",
     "category": "Sculpture"
   },
@@ -92,8 +92,8 @@
   },
   {
     "src": "images/kenryu-001.jpg",
-    "title": "Kenry\u016b",
-    "original": "Kenryu\u2560\u00e4001.jpg",
+    "title": "Kenryū",
+    "original": "Kenryu╠ä001.jpg",
     "num": "001",
     "category": "Sculpture"
   },
@@ -210,13 +210,6 @@
     "category": "Sculpture"
   },
   {
-    "src": "images/photoshoot-101.jpg",
-    "title": "PHOTOSHOOT",
-    "original": "Photoshoot101.jpg",
-    "num": "101",
-    "category": "Drawing"
-  },
-  {
     "src": "images/skewered-balance-002.jpg",
     "title": "Skewered Balance",
     "original": "Skewered Balance002.jpg",
@@ -243,13 +236,6 @@
     "original": "Weight To Bear002.jpg",
     "num": "002",
     "category": "Sculpture"
-  },
-  {
-    "src": "images/other-side-002.jpg",
-    "title": "Otherside",
-    "original": "Other Side002.jpg",
-    "num": "002",
-    "category": "Mixed Media"
   },
   {
     "src": "images/weight-to-bear-003.jpg",
@@ -285,13 +271,6 @@
     "original": "Small World003.jpeg",
     "num": "003",
     "category": "Sculpture"
-  },
-  {
-    "src": "images/other-side-001.jpg",
-    "title": "Otherside",
-    "original": "Other Side001.jpg",
-    "num": "001",
-    "category": "Mixed Media"
   },
   {
     "src": "images/throne-004.jpg",
@@ -337,14 +316,14 @@
   },
   {
     "src": "images/ichabod-001.jpg",
-    "title": "Ichabad",
+    "title": "Ichabod",
     "original": "Ichabod001.jpg",
     "num": "001",
     "category": "Sculpture"
   },
   {
     "src": "images/ichabod-003.jpg",
-    "title": "Ichabad",
+    "title": "Ichabod",
     "original": "Ichabod003.jpg",
     "num": "003",
     "category": "Sculpture"
@@ -400,7 +379,7 @@
   },
   {
     "src": "images/ichabod-002.jpg",
-    "title": "Ichabad",
+    "title": "Ichabod",
     "original": "Ichabod002.jpg",
     "num": "002",
     "category": "Sculpture"
@@ -478,7 +457,7 @@
   {
     "src": "images/upsi-down-is-he-101.jpg",
     "title": "Upsi Down Is He",
-    "original": "Upsi Down Is He \u0393\u00c7\u00f6 upside-down drawing101.jpg",
+    "original": "Upsi Down Is He ΓÇö upside-down drawing101.jpg",
     "num": "101",
     "category": "Drawing"
   },
@@ -554,16 +533,37 @@
   },
   {
     "src": "images/small-world-001.jpg",
-    "title": "Small world",
+    "title": "Small World",
     "original": "Small world001.jpg",
     "num": "001",
     "category": "Sculpture"
   },
   {
-    "src": "images/otherside-003.jpg",
+    "src": "images/detour-001.jpg",
     "title": "Otherside",
-    "original": "Otherside003.jpg",
-    "num": "003",
+    "original": "Israel's photo sent Dec 18, 2026: 7f1a25bbfe2a6ee3981ab2414b4975551bbbd5c5352aa3b0c9054fc15b0466ed.jpg",
+    "num": "004",
+    "category": "Mixed Media"
+  },
+  {
+    "src": "images/detour-002.jpg",
+    "title": "Otherside",
+    "original": "Israel's photo sent Dec 18, 2026: 842b803a1cef56fd58acc2f1c6ba694f2244f0a0f1e103fb94b057f19d6a8974.jpg",
+    "num": "005",
+    "category": "Mixed Media"
+  },
+  {
+    "src": "images/detour-003.jpg",
+    "title": "Otherside",
+    "original": "Israel's photo sent Dec 18, 2026: 39e230102a23309c1ddd6c77de11bbcfc75ad5672d70847218c25e0bfbfd3073.jpg",
+    "num": "006",
+    "category": "Mixed Media"
+  },
+  {
+    "src": "images/detour-005.jpg",
+    "title": "Otherside",
+    "original": "Israel's photo sent Dec 18, 2026: d2bb2c377a31a1c2356bdda1db1129c0f0867a621ec3881244923da75fdfb3ff.jpg",
+    "num": "008",
     "category": "Mixed Media"
   },
   {
@@ -597,7 +597,7 @@
   {
     "src": "images/curbside-street-chicken-101.jpg",
     "title": "Curbside Street Chicken",
-    "original": "Curbside Street Chicken101.jpg",
+    "original": "Israel's photo sent Dec 18, 2026",
     "num": "101",
     "category": "Drawing"
   },
@@ -618,7 +618,7 @@
   {
     "src": "images/daily-bread-101.jpg",
     "title": "Daily Bread",
-    "original": "Daily Bread101.jpg",
+    "original": "Israel's photo sent Dec 18, 2026",
     "num": "101",
     "category": "Drawing"
   },
@@ -652,8 +652,8 @@
   },
   {
     "src": "images/worry-bout-wha-they-all-dead-101.jpg",
-    "title": "Worry Bout Wha The All Dead",
-    "original": "Worry Bout Wha They All Dead101.jpg",
+    "title": "Worry Bout Wha They All Dead",
+    "original": "Israel's photo sent Dec 18, 2026",
     "num": "101",
     "category": "Drawing"
   },
@@ -663,5 +663,33 @@
     "original": "My Starry:Dark Night001.jpg",
     "num": "001",
     "category": "Mixed Media"
+  },
+  {
+    "src": "images/ichabod-004.jpg",
+    "title": "Ichabod",
+    "original": "Drive: Israel’s Submitted Art Works/Ichabod (2nd POV)",
+    "num": "004",
+    "category": "Sculpture"
+  },
+  {
+    "src": "images/upon-this-rock-004.jpg",
+    "title": "Upon This Rock",
+    "original": "Drive: Israel’s Submitted Art Works/Upon This Rock (2nd POV)",
+    "num": "004",
+    "category": "Sculpture"
+  },
+  {
+    "src": "images/upon-this-rock-005.jpg",
+    "title": "Upon This Rock",
+    "original": "Drive: Israel’s Submitted Art Works/Upon His Rock (3rd Lock)",
+    "num": "005",
+    "category": "Sculpture"
+  },
+  {
+    "src": "images/fought-the-heart-out-001.jpg",
+    "title": "Fought The Heart Out",
+    "original": "Israel's photo sent Dec 18, 2026, background cropped",
+    "num": "001",
+    "category": "Painting"
   }
 ]

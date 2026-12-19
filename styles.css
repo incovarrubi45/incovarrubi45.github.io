@@ -50,3 +50,73 @@ footer{padding:25px 4.5vw;color:#777;display:flex;justify-content:space-between;
 
 /* Refinements from artist review */
 .exhibition-placeholder{aspect-ratio:4/3;background:#141414;border:1px dashed #393939;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:#d8d8d8;gap:8px}.exhibition-placeholder span{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em}.exhibition-placeholder small{font-size:.75rem;color:#858585}.flyer-open{display:inline-block;border:0;border-bottom:1px solid var(--accent);background:transparent;color:var(--text);padding:0 0 4px;font:inherit;cursor:pointer}.flyer-open:hover{color:var(--accent)}.flyer-modal{display:none;position:fixed;inset:0;z-index:100;background:#000e;align-items:center;justify-content:center;padding:24px}.flyer-modal.open{display:flex}.flyer-modal-inner{background:#111;border:1px solid #343434;max-width:min(94vw,1000px);max-height:94vh;padding:16px;display:flex;flex-direction:column}.flyer-modal-head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:12px}.flyer-modal-head strong{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}.flyer-modal-head button{background:none;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}.flyer-modal img{max-width:100%;max-height:calc(94vh - 80px);object-fit:contain}.statement-page{max-width:900px;margin:0 auto;padding:20px 0}.statement-page .about-text{max-width:800px;font-size:1.05rem}.statement-page .statement{margin-top:45px}.page-content .inline-link{background:none;color:inherit;font:inherit;cursor:pointer}.exhibition .inline-link{font-size:.8rem}
+
+/* Preview fixes, Dec 18 2026 (local only) */
+@media(max-width:600px){.nav{flex-wrap:wrap;justify-content:flex-start;column-gap:16px;row-gap:10px}}
+.button-link{display:inline-block;border:1px solid var(--accent);padding:13px 22px;color:var(--text);text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;text-decoration:none}
+.button-link:hover,.button-link:focus{background:var(--accent);color:#090909}
+.commission-cta{margin:0 0 26px}
+.events-section{border-top:1px solid var(--line);padding-top:60px}
+.events-section h2{font-size:clamp(2rem,4vw,3.2rem);margin:6px 0 28px}
+.event-card .eyebrow{margin-bottom:10px}
+.events-section .page-grid{grid-template-columns:minmax(0,560px)}
+
+/* Work viewer: carousel, details, previous/next work (preview update Dec 18, 2026) */
+.result-count{color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;margin:-14px 0 16px}
+#modal.modal{padding:0 0 40px;overflow-y:auto;overscroll-behavior:contain}
+#modal .modal-top{padding:12px 4vw 12px;align-items:center}
+#modal .modal-top h2{font-size:clamp(1.6rem,6vw,3.4rem)}
+#modal .close{min-width:44px;min-height:44px;font-size:2.2rem;line-height:1}
+.carousel{position:relative;background:#0c0c0c}
+.carousel-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.carousel-track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;height:min(68vh,760px);padding:8px 4vw}
+.slide img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;display:block}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid #555;background:rgba(10,10,10,.72);color:#fff;font-size:1.9rem;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 4px}
+.carousel-btn.prev{left:8px}.carousel-btn.next{right:8px}
+.carousel-btn:hover,.carousel-btn:focus-visible{border-color:var(--accent);color:var(--accent)}
+.carousel-btn[hidden]{display:none}
+.carousel-controls{display:flex;align-items:center;justify-content:center;gap:14px;padding:12px 4vw 0;min-height:34px}
+.carousel-dots{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.carousel-dots[hidden]{display:none}
+.dot{width:10px;height:10px;border-radius:50%;border:1px solid #888;background:transparent;padding:0;cursor:pointer;position:relative}
+.dot::after{content:"";position:absolute;inset:-9px}
+.dot.active{background:var(--accent);border-color:var(--accent)}
+.carousel-counter{color:#bbb;font-size:.75rem;letter-spacing:.1em}
+.carousel-hint{color:#777;font-size:.72rem;text-align:center;margin:6px 4vw 0}
+.modal-details{max-width:760px;margin:18px auto 0;padding:0 5vw}
+.detail-list{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0}
+.detail-list dt{color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.14em;padding-top:3px}
+.detail-list dd{margin:0;color:#eee;font-size:.95rem}
+.detail-desc{color:#c8c8c8;font-size:.92rem;margin:14px 0 0}
+.work-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:760px;margin:22px auto 0;padding:16px 5vw 0;border-top:1px solid var(--line)}
+.work-step{background:none;border:1px solid #444;color:#eee;padding:10px 14px;cursor:pointer;font-size:.8rem;max-width:42%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-height:44px}
+.work-step:hover,.work-step:focus-visible{border-color:var(--accent);color:var(--accent)}
+.work-position{color:var(--muted);font-size:.7rem;letter-spacing:.12em;white-space:nowrap}
+.modal-actions{display:flex;gap:22px;flex-wrap:wrap;max-width:760px;margin:18px auto 0;padding:0 5vw}
+.filter:focus-visible,.work:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.slide{height:min(58vh,620px);padding:6px 2vw}.carousel-btn{width:42px;height:42px}.detail-list{grid-template-columns:76px 1fr;gap:6px 12px}}
+
+/* Where to find me next */
+.next-section{border-bottom:1px solid var(--line)}
+.next-section h2{font-size:clamp(2.2rem,5vw,4rem);line-height:.9;letter-spacing:-.06em;margin:8px 0 24px}
+.next-list{display:grid;gap:14px;max-width:760px}
+.next-item{border:1px solid #252525;background:#101010;padding:18px 20px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start}
+.next-when{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;line-height:1.4}
+.next-item h3{margin:0 0 6px;font-size:1.25rem;font-weight:700}
+.next-item p{margin:3px 0;color:#c8c8c8;font-size:.9rem}
+.next-item .next-links{margin-top:10px;display:flex;gap:18px;flex-wrap:wrap}
+.next-empty{color:#aaa}
+@media(max-width:600px){.next-item{grid-template-columns:1fr;gap:8px;padding:16px}}
+/* Exhibition documentation carousel */
+#flyer-modal .flyer-modal-inner{width:min(94vw,1000px);padding:14px}
+.doc-carousel .slide{height:min(70vh,720px);padding:4px}
+.doc-carousel .slide a{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+#flyer-modal .doc-carousel img{max-height:100%;max-width:100%;width:auto}
+#flyer-modal .flyer-modal-head button{min-width:44px;min-height:44px}
+@media(max-width:600px){#flyer-modal{padding:8px}#flyer-modal .flyer-modal-inner{width:100%;max-width:100%;max-height:96vh}.doc-carousel .slide{height:64vh}}
+
+.next-with-image{display:grid;grid-template-columns:minmax(0,760px) minmax(220px,300px);gap:32px;align-items:start}
+.next-event-image{margin:0;min-height:100%;overflow:hidden;border:1px solid #252525;background:#101010}
+.next-event-image img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 55%}
+@media(max-width:800px){.next-with-image{grid-template-columns:1fr}.next-event-image img{min-height:0;height:auto;max-height:620px;object-fit:cover}}

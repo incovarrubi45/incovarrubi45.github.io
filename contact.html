@@ -1,6 +1,45 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact — INC</title><meta name="description" content="Official portfolio of Dallas-based artist Israel Navon Covarrubias."><meta name="theme-color" content="#090909"><link rel="stylesheet" href="styles.css"></head><body><nav><a class="logo" href="index.html" aria-label="INC home">INC</a><ul class="nav">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact — INC</title><meta name="description" content="Official portfolio of Dallas-based artist Israel Navon Covarrubias."><meta name="theme-color" content="#090909"><link rel="stylesheet" href="styles.css"><style>
+.contact-form{width:100%;max-width:620px;margin:34px 0 0;display:grid;gap:20px}
+.contact-form .field{display:flex;flex-direction:column;gap:9px;min-width:0}
+.contact-form label{font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;color:#b5b5b5}
+.contact-form .req{color:var(--accent);margin-left:3px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;background:#111;color:var(--text);border:1px solid #3a3a3a;padding:14px 15px;font:inherit;font-size:1rem;line-height:1.4;border-radius:0;-webkit-appearance:none;appearance:none}
+.contact-form textarea{min-height:150px;resize:vertical}
+.contact-form select{background-image:linear-gradient(45deg,transparent 50%,var(--accent) 50%),linear-gradient(135deg,var(--accent) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:44px}
+.contact-form select:invalid{color:#8f8f8f}
+.contact-form option{background:#111;color:var(--text)}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.contact-form .form-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:4px}
+.contact-form .send-btn{display:inline-block;background:var(--accent);color:#090909;border:1px solid var(--accent);padding:14px 26px;font:inherit;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;cursor:pointer}
+.contact-form .send-btn:hover,.contact-form .send-btn:focus{background:transparent;color:var(--accent)}
+.contact-form .form-status{margin:0;color:var(--accent);font-size:.85rem}
+.contact-form .form-status:empty{display:none}
+@media(max-width:600px){.contact-form{margin-top:28px;gap:18px}.contact-form .send-btn{width:100%}}
+</style></head><body><nav><a class="logo" href="index.html" aria-label="INC home">INC</a><ul class="nav">
 <li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="exhibitions.html">Exhibitions</a></li><li><a href="artist-bio.html">Bio</a></li><li><a href="artist-statement.html">Statement</a></li><li><a href="resume.html">Résumé</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul><div class="socials" aria-label="Social links">
 <a href="https://www.facebook.com/share/1EYhy8aW3t/?mibextid=wwXIfr" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener">f</a>
 <a href="https://www.instagram.com/1nccy07/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener">◎</a>
 <a href="https://youtube.com/@inc-yaw" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener">▶</a>
-<a href="https://www.linkedin.com/in/israel-covarrubias-417422427/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">in</a></div></nav><main><header class="page-hero"><div class="eyebrow">07 / Get in touch</div><h1>Contact</h1><p>For commissions, exhibition inquiries, collaborations, and other professional opportunities.</p></header><section class="page-content contact"><div class="label">Email</div><h2>Let's make<br>something.</h2><a class="email" href="mailto:incovarrubi45@gmail.com">incovarrubi45@gmail.com ↗</a><div style="margin-top:35px"><div class="label">Find INC online</div><a class="social-link" href="https://www.instagram.com/1nccy07/" target="_blank" rel="noopener">◎ Instagram</a><a class="social-link" href="https://youtube.com/@inc-yaw" target="_blank" rel="noopener">▶ YouTube</a><a class="social-link" href="https://www.facebook.com/share/1EYhy8aW3t/?mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a><a class="social-link" href="https://www.linkedin.com/in/israel-covarrubias-417422427/" target="_blank" rel="noopener">in LinkedIn</a></div></section></main><footer><span>INC — Israel Navon Covarrubias</span><span>Dallas, Texas · Artist / Sculptor</span></footer></body></html>
+<a href="https://www.linkedin.com/in/israel-covarrubias-417422427/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">in</a></div></nav><main><header class="page-hero"><div class="eyebrow">07 / Get in touch</div><h1>Contact</h1><p>For exhibition inquiries, collaborations, and professional opportunities.</p></header><section class="page-content contact"><h2>Let's work<br>together.</h2><form class="contact-form" id="contact-form" action="https://formsubmit.co/incovarrubi45@gmail.com" method="post">
+<div class="field"><label for="cf-name">Name<span class="req" aria-hidden="true">*</span></label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="cf-contact">Email, phone, or Instagram<span class="req" aria-hidden="true">*</span></label><input id="cf-contact" name="contact" type="text" autocomplete="off" required></div>
+<div class="field"><label for="cf-topic">What would you like to talk about?</label><select id="cf-topic" name="topic"><option value="" selected>Choose one</option><option>Exhibition inquiry</option><option>Collaboration</option><option>Professional opportunity</option><option>Other</option></select></div>
+<div class="field"><label for="cf-message">Message<span class="req" aria-hidden="true">*</span></label><textarea id="cf-message" name="message" required></textarea></div>
+<input type="hidden" name="_subject" value="New message from incovarrubias.me">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div class="form-actions"><button class="send-btn" type="submit">Send message</button><p class="form-status" id="cf-status" role="status" aria-live="polite"></p></div>
+</form><div style="margin-top:35px"><div class="label">Find INC online</div><a class="social-link" href="https://www.instagram.com/1nccy07/" target="_blank" rel="noopener">◎ Instagram</a><a class="social-link" href="https://youtube.com/@inc-yaw" target="_blank" rel="noopener">▶ YouTube</a><a class="social-link" href="https://www.facebook.com/share/1EYhy8aW3t/?mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a><a class="social-link" href="https://www.linkedin.com/in/israel-covarrubias-417422427/" target="_blank" rel="noopener">in LinkedIn</a></div></section></main><footer><span>INC — Israel Navon Covarrubias</span><span>Dallas, Texas · Artist</span></footer><script>
+(function(){
+  var f=document.getElementById('contact-form');
+  var st=document.getElementById('cf-status');
+  f.addEventListener('submit',function(e){
+    var missing=[];
+    [['cf-name','Name'],['cf-contact','Email, phone, or Instagram'],['cf-message','Message']].forEach(function(x){
+      var el=document.getElementById(x[0]);
+      if(!el.value.trim()){ missing.push(x[1]); el.setAttribute('aria-invalid','true'); } else { el.removeAttribute('aria-invalid'); }
+    });
+    if(missing.length){ e.preventDefault(); st.textContent='Please fill in: '+missing.join(', ')+'.'; }
+  });
+})();
+</script></body></html>
